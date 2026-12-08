@@ -81,7 +81,7 @@
 <header>
   <h1>PresupuestoOficio</h1>
   <p>Política de Privacidad</p>
-  <p class="updated">Última actualización: 23 de noviembre de 2026</p>
+  <p class="updated">Última actualización: 8 de diciembre de 2026</p>
 </header>
 
 <main>
@@ -99,7 +99,7 @@
       <a href="mailto:serpadvlp@gmail.com">serpadvlp@gmail.com</a>.
     </p>
     <div class="highlight">
-      <p>🔒 Tus datos de trabajo (perfil, clientes y presupuestos) se guardan en tu dispositivo. La Aplicación no dispone de servidores propios donde almacenarlos. Sí utiliza servicios de Google, que se describen más abajo.</p>
+      <p>🔒 Tus datos de trabajo (perfil, clientes, presupuestos, fotos y firmas) se guardan en tu dispositivo. La Aplicación no dispone de servidores propios donde almacenarlos. Sí utiliza servicios de Google, que se describen más abajo.</p>
     </div>
   </section>
 
@@ -109,12 +109,23 @@
     <ul>
       <li><strong>Tu perfil profesional:</strong> nombre o razón social, identificador fiscal, dirección, teléfono, correo electrónico, oficio y logotipo.</li>
       <li><strong>Tus clientes:</strong> nombre, teléfono, correo electrónico, identificador fiscal, dirección y notas.</li>
-      <li><strong>Presupuestos:</strong> partidas de trabajo, importes, impuestos, anticipos, estado y fechas.</li>
+      <li><strong>Presupuestos:</strong> partidas de trabajo, importes, impuestos, anticipos, estado y fechas. Incluye los presupuestos archivados y los de la papelera.</li>
+      <li><strong>Fotos del trabajo:</strong> las que adjuntas a un presupuesto, con su nota y su momento (antes o después).</li>
+      <li><strong>Foto de cada línea:</strong> la foto propia que puedes añadir a una línea del presupuesto.</li>
+      <li><strong>Imágenes del catálogo:</strong> la imagen de cada partida de tu catálogo.</li>
+      <li><strong>Firma del cliente:</strong> la que el cliente dibuja en la pantalla.</li>
+      <li><strong>Tu firma:</strong> la firma del profesional que dibujas en Mi empresa.</li>
       <li><strong>Avisos y citas:</strong> etiqueta, nota, fecha y hora.</li>
       <li><strong>Preferencias:</strong> idioma, moneda, configuración fiscal y de los documentos.</li>
       <li><strong>Archivo de facturas antiguas:</strong> la Aplicación ya no emite facturas, pero conserva, solo para consulta, las que se crearon con versiones anteriores.</li>
     </ul>
     <span class="badge">Almacenamiento en el dispositivo</span>
+    <p>
+      Las fotos y las imágenes se vuelven a codificar al guardarlas y no conservan la
+      ubicación ni los demás metadatos de la cámara. La Aplicación no guarda tu ubicación.
+      Ten en cuenta que tu cámara o tu galería pueden guardarla en su propia copia de la foto,
+      según tus ajustes.
+    </p>
     <p>Estos datos no se envían a ningún servidor nuestro. Salen del dispositivo solo en los casos descritos en las secciones de servicios de terceros, copias de seguridad y compartir.</p>
   </section>
 
@@ -133,19 +144,28 @@
     <p>La Aplicación incluye los siguientes servicios, prestados por Google:</p>
     <ul>
       <li>
-        <strong>Firebase Analytics:</strong> está siempre activo. Recoge eventos de uso
+        <strong>Firebase Analytics:</strong> recoge eventos de uso
         (por ejemplo, que se ha creado un presupuesto, un cliente o un aviso) y
         propiedades como tu oficio, tu moneda y si tienes la versión premium.
-        La Aplicación no ofrece un interruptor para desactivarlo.
+        Está activado por defecto y puedes desactivarlo en Ajustes &gt; Privacidad &gt;
+        «Estadísticas de uso». Al apagarlo, la Aplicación deja de recoger esos datos y
+        borra los datos de analítica guardados en tu dispositivo; lo que ya se hubiera enviado a Google
+        sigue la política de retención de Firebase. Este interruptor solo afecta a Firebase
+        Analytics: no afecta a AdMob ni a Crashlytics. Al abrir la Aplicación por primera vez,
+        Firebase puede registrar eventos automáticos antes de que puedas apagarlo.
       </li>
       <li>
         <strong>Firebase Crashlytics:</strong> en la versión publicada recibe informes de
         errores con el tipo de error y su pila técnica. No se envía el texto del error ni
-        datos de tus clientes o presupuestos.
+        datos de tus clientes o presupuestos. No depende del interruptor
+        «Estadísticas de uso»: sigue activo aunque lo apagues.
       </li>
       <li>
         <strong>Google AdMob:</strong> solo en la versión gratuita se muestran anuncios.
-        AdMob puede usar el identificador de publicidad de tu dispositivo y otros datos
+        En la versión premium no se piden ni se muestran anuncios, y la Aplicación no inicia
+        el SDK de anuncios.
+        AdMob puede usar el identificador de publicidad de tu dispositivo, la ubicación
+        aproximada que se deduce de la dirección IP y otros datos
         técnicos para mostrarlos. Puedes restablecer o desactivar ese identificador
         en los ajustes de Android (Google &gt; Anuncios).
       </li>
@@ -156,13 +176,16 @@
       </li>
     </ul>
     <p>
-      Los anuncios pueden ser personalizados: la Aplicación usa la configuración por
-      defecto de AdMob y no muestra un formulario de consentimiento propio.
-      El SDK de Google Mobile Ads se inicia al abrir la Aplicación también en la versión
-      premium, aunque en ella no se muestren anuncios.
+      En las regiones donde Google lo exige (por ejemplo, el Espacio Económico Europeo y el
+      Reino Unido), antes de mostrar anuncios aparece el formulario de consentimiento de
+      Google. La personalización de los anuncios depende de lo que elijas en él. Fuera de esas
+      regiones, los anuncios pueden personalizarse según los ajustes de anuncios de tu
+      dispositivo y de tu cuenta de Google. Si Google lo exige,
+      en Ajustes &gt; Privacidad aparece la fila «Opciones de privacidad» para cambiar o
+      retirar tu elección.
     </p>
     <p>
-      Al comprar, restaurar o activar la versión premium, Firebase Analytics recibe los identificadores de la transacción de
+      Si tienes activado «Estadísticas de uso», al comprar, restaurar o activar la versión premium Firebase Analytics recibe los identificadores de la transacción de
       Google Play (identificador de compra y de pedido) y, si la compra falla, el código
       y el mensaje de error que devuelve Google Play.
     </p>
@@ -181,9 +204,11 @@
   <section aria-labelledby="sec5">
     <h2 id="sec5"><span class="icon" aria-hidden="true">💾</span> Copias de seguridad</h2>
     <ul>
-      <li><strong>Copia automática de Android:</strong> la Aplicación permite la copia de seguridad de Android. Si la tienes activada, Android puede guardar en tu cuenta de Google la base de datos de la Aplicación (incluidos tus clientes y presupuestos) y sus preferencias, y restaurarlas al cambiar de móvil. La gestiona Google, no SerPaDev.</li>
-      <li><strong>Copia manual:</strong> puedes exportar una copia en un archivo JSON desde Ajustes. Ese archivo contiene tus datos y es tuyo: tú decides dónde guardarlo y con quién compartirlo.</li>
-      <li><strong>Copia automática local:</strong> la Aplicación guarda copias en una carpeta privada de su propio espacio en tu dispositivo.</li>
+      <li><strong>Copia automática de Android:</strong> la Aplicación permite la copia de seguridad de Android. Si la tienes activada, Android puede guardar en tu cuenta de Google la base de datos de la Aplicación (incluidos tus clientes, presupuestos y tus firmas, que se guardan en ella) y sus preferencias, y restaurarlas al cambiar de móvil. No incluye las fotos ni las imágenes: esas se recuperan con la copia manual en ZIP. La gestiona Google, no SerPaDev.</li>
+      <li><strong>Copia manual:</strong> puedes exportar una copia desde Ajustes. Puede ser un ZIP con las imágenes (si eliges incluir las fotos) o un archivo JSON sin ellas; en ambos casos las firmas van dentro de la copia. Ese archivo contiene tus datos y es tuyo: tú decides dónde guardarlo y con quién compartirlo.</li>
+      <li><strong>Guardar copia en el móvil (Android):</strong> guarda la copia en la carpeta que elijas mediante el selector del sistema. Es tu archivo: protégelo y no lo compartas con tus clientes.</li>
+      <li><strong>Qué incluyen las copias:</strong> los presupuestos archivados y los de la papelera, hasta que se vacía la papelera o se purgan. Las copias que ya hiciste conservan lo que contenían cuando las hiciste.</li>
+      <li><strong>Copia automática local:</strong> antes de restaurar datos, la Aplicación guarda copias en una carpeta privada de su propio espacio en tu dispositivo. Llevan los datos y las firmas, pero no las imágenes.</li>
     </ul>
   </section>
 
@@ -195,9 +220,17 @@
       abrir el chat o la llamada con un cliente. Lo que se comparte queda sujeto a la
       política de la aplicación que elijas.
     </p>
+    <p>Tus fotos, firmas e imágenes salen del dispositivo solo si las incluyes en un PDF que compartes o si exportas una copia. Qué entra en el PDF:</p>
+    <ul>
+      <li>Las fotos del trabajo, solo si activas «Incluir fotos en el PDF» en ese presupuesto.</li>
+      <li>La foto de cada línea, como miniatura junto a la línea. En el PDF A4, el anexo «Fotos de las partidas en grande» es opcional y viene apagado por defecto.</li>
+      <li>La firma del cliente y tu firma. Tu firma puedes apagarla con «Incluir mi firma en los PDF».</li>
+    </ul>
     <p>
       Los archivos temporales (PDF, exportaciones) se guardan en la caché privada de la
-      Aplicación y se borran automáticamente pasado un tiempo.
+      Aplicación y se borran automáticamente pasado un tiempo (al menos una hora, en la
+      siguiente pasada de limpieza). Al compartir, el componente que usa la Aplicación para compartir
+      guarda una copia del archivo en esa caché privada; se borra con la misma limpieza.
     </p>
   </section>
 
@@ -218,13 +251,14 @@
       <li><strong>Alarmas exactas (solo hasta Android 12L) e inicio del dispositivo:</strong> para programar y recuperar los avisos tras reiniciar el móvil.</li>
       <li><strong>Mantener activo el dispositivo:</strong> para que los avisos se entreguen a tiempo.</li>
     </ul>
-    <p>La Aplicación no te pide acceso a la ubicación ni al micrófono. Para elegir un logotipo accede solo a la imagen que seleccionas de tu galería.</p>
+    <p>La Aplicación no te pide acceso a la ubicación ni al micrófono. Para elegir un logotipo o una imagen accede solo a la que seleccionas; para hacer una foto usa la cámara del sistema. La Aplicación no pide el permiso de cámara.</p>
   </section>
 
   <section aria-labelledby="sec9">
     <h2 id="sec9"><span class="icon" aria-hidden="true">🗑️</span> Cómo borrar tus datos</h2>
     <ul>
       <li>Puedes editar los datos de tu perfil y eliminar clientes, presupuestos y avisos desde la propia Aplicación.</li>
+      <li>Al eliminar un presupuesto va a la papelera (las plantillas se eliminan directamente), donde se conserva 30 días antes de borrarse. Con «Eliminar definitivamente» o «Vaciar papelera» se borran ya, junto con las fotos y las firmas de ese presupuesto. Una imagen que use otro presupuesto o el catálogo se conserva mientras alguien la use.</li>
       <li>Al desinstalar la Aplicación o borrar sus datos en los ajustes de Android se elimina lo guardado en tu dispositivo.</li>
       <li>Si tenías activada la copia de seguridad de Android, la copia almacenada por Google se gestiona desde los ajustes de copia de seguridad de tu cuenta de Google.</li>
       <li>Los archivos que hayas compartido o exportado no se borran con la Aplicación: eliminarlos depende de ti.</li>
