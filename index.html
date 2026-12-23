@@ -81,7 +81,7 @@
 <header>
   <h1>PresupuestoOficio</h1>
   <p>Política de Privacidad</p>
-  <p class="updated">Última actualización: 20 de diciembre de 2026</p>
+  <p class="updated">Última actualización: 23 de diciembre de 2026</p>
 </header>
 
 <main>
@@ -107,7 +107,7 @@
     <h2 id="sec2"><span class="icon" aria-hidden="true">📦</span> Datos que guarda la aplicación y dónde</h2>
     <p>La Aplicación guarda en el almacenamiento de tu dispositivo los datos que tú introduces:</p>
     <ul>
-      <li><strong>Tu perfil profesional:</strong> nombre o razón social, identificador fiscal, dirección, teléfono, correo electrónico, oficio, logotipo, eslogan y datos de pago (con el texto del código QR, si lo usas).</li>
+      <li><strong>Tu perfil profesional:</strong> nombre o razón social, identificador fiscal, dirección, teléfono, correo electrónico, oficio, logotipo, eslogan y datos de pago (con el texto del código QR o la imagen del código QR que te da tu banco, si los usas).</li>
       <li><strong>Tus clientes:</strong> nombre, teléfono, correo electrónico, identificador fiscal, dirección y notas.</li>
       <li><strong>Presupuestos:</strong> partidas de trabajo, importes, impuestos, anticipos, estado y fechas. Incluye los presupuestos archivados y los de la papelera.</li>
       <li><strong>Fotos del trabajo:</strong> las que adjuntas a un presupuesto, con su nota y su momento (antes o después).</li>
@@ -153,7 +153,7 @@
         aproximados, cuántos presupuestos has creado y en cuántos días distintos has creado o
         compartido presupuestos (por ejemplo, «de 4 a 10 presupuestos» o «de 8 a 15 días»).
         También registra desde qué pantalla se abre la compra de la versión premium. No se envían
-        datos de tus clientes, importes ni fechas exactas, ni el texto de tu eslogan o de tu código QR.
+        datos de tus clientes, importes ni fechas exactas, ni el texto de tu eslogan o de tu código QR, ni la imagen del código QR de tu banco.
         Está activado por defecto y puedes desactivarlo en Ajustes &gt; Privacidad &gt;
         «Estadísticas de uso». Al apagarlo, la Aplicación deja de recoger esos datos y
         borra los datos de analítica guardados en tu dispositivo; lo que ya se hubiera enviado a Google
@@ -212,11 +212,11 @@
   <section aria-labelledby="sec5">
     <h2 id="sec5"><span class="icon" aria-hidden="true">💾</span> Copias de seguridad</h2>
     <ul>
-      <li><strong>Copia automática de Android:</strong> la Aplicación permite la copia de seguridad de Android. Si la tienes activada, Android puede guardar en tu cuenta de Google la base de datos de la Aplicación (incluidos tus clientes, presupuestos y tus firmas, también la firma de conformidad de tus clientes, que se guardan en ella) y sus preferencias, y restaurarlas al cambiar de móvil. No incluye las fotos ni las imágenes: esas se recuperan con la copia manual en ZIP. La gestiona Google, no SerPaDev.</li>
-      <li><strong>Copia manual:</strong> puedes exportar una copia desde Ajustes. Puede ser un ZIP con las imágenes (si eliges incluir las fotos, también las de la conformidad) o un archivo JSON sin ellas; en ambos casos las firmas, incluida la de conformidad, van dentro de la copia. Ese archivo contiene tus datos y es tuyo: tú decides dónde guardarlo y con quién compartirlo.</li>
+      <li><strong>Copia automática de Android:</strong> la Aplicación permite la copia de seguridad de Android. Si la tienes activada, Android puede guardar en tu cuenta de Google la base de datos de la Aplicación (incluidos tus clientes, presupuestos y tus firmas, también la firma de conformidad de tus clientes, y la imagen del código QR de tu banco, que se guardan en ella) y sus preferencias, y restaurarlas al cambiar de móvil. No incluye las fotos ni las imágenes: esas se recuperan con la copia manual en ZIP. La gestiona Google, no SerPaDev.</li>
+      <li><strong>Copia manual:</strong> puedes exportar una copia desde Ajustes. Puede ser un ZIP con las imágenes (si eliges incluir las fotos, también las de la conformidad) o un archivo JSON sin ellas; en ambos casos las firmas, incluida la de conformidad, y la imagen del código QR de tu banco van dentro de la copia. Ese archivo contiene tus datos y es tuyo: tú decides dónde guardarlo y con quién compartirlo.</li>
       <li><strong>Guardar copia en el móvil (Android):</strong> guarda la copia en la carpeta que elijas mediante el selector del sistema. Es tu archivo: protégelo y no lo compartas con tus clientes.</li>
       <li><strong>Qué incluyen las copias:</strong> los presupuestos archivados y los de la papelera, hasta que se vacía la papelera o se purgan. Las copias que ya hiciste conservan lo que contenían cuando las hiciste.</li>
-      <li><strong>Copia automática local:</strong> antes de restaurar datos, la Aplicación guarda copias en una carpeta privada de su propio espacio en tu dispositivo. Llevan los datos y las firmas (también la de conformidad), pero no las imágenes.</li>
+      <li><strong>Copia automática local:</strong> antes de restaurar datos, la Aplicación guarda copias en una carpeta privada de su propio espacio en tu dispositivo. Llevan los datos, las firmas (también la de conformidad) y la imagen del código QR de tu banco, pero no las fotos ni las demás imágenes.</li>
     </ul>
   </section>
 
@@ -234,7 +234,7 @@
       <li>La foto de cada línea, como miniatura junto a la línea. En el PDF A4, el anexo «Fotos de las partidas en grande» es opcional y viene apagado por defecto.</li>
       <li>La firma del cliente y tu firma. Tu firma puedes apagarla con «Incluir mi firma en los PDF».</li>
       <li>La conformidad de trabajo se comparte como un PDF aparte, sin precios, con sus propias fotos (hasta 4) y la firma de conformidad de tu cliente, solo cuando tú lo compartes.</li>
-      <li>Tu eslogan sale en los PDF. El código QR de pago, si lo activas, sale en el cuadro de datos de pago y contiene exactamente el texto que has escrito (por ejemplo un IBAN, un teléfono o un enlace de pago): quien reciba el PDF podrá verlo. La Aplicación no abre ni consulta ese contenido.</li>
+      <li>Tu eslogan sale en los PDF. El código QR de pago, si lo activas, sale en el cuadro de datos de pago y contiene exactamente el texto que has escrito (por ejemplo un IBAN, un teléfono o un enlace de pago): quien reciba el PDF podrá verlo. La Aplicación no abre ni consulta ese contenido. Si en lugar del texto eliges la imagen del código QR que te da tu banco, en el PDF sale esa imagen, en escala de grises, y quien reciba el PDF podrá escanearla; la Aplicación no lee ni interpreta lo que contiene.</li>
     </ul>
     <p>
       Los archivos temporales (PDF, exportaciones) se guardan en la caché privada de la
