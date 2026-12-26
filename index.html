@@ -81,7 +81,7 @@
 <header>
   <h1>PresupuestoOficio</h1>
   <p>Política de Privacidad</p>
-  <p class="updated">Última actualización: 23 de diciembre de 2026</p>
+  <p class="updated">Última actualización: 25 de diciembre de 2026</p>
 </header>
 
 <main>
@@ -123,20 +123,22 @@
     <span class="badge">Almacenamiento en el dispositivo</span>
     <p>
       Las fotos y las imágenes se vuelven a codificar al guardarlas y no conservan la
-      ubicación ni los demás metadatos de la cámara. La Aplicación no guarda tu ubicación.
+      ubicación ni los demás metadatos de la cámara. La Aplicación no guarda tu ubicación, con una salvedad: las copias
+      temporales que se describen en «Compartir documentos» pueden conservar la de la foto hasta que se borran.
       Ten en cuenta que tu cámara o tu galería pueden guardarla en su propia copia de la foto,
       según tus ajustes.
       Para elegir fotos, la Aplicación usa el selector de fotos del sistema Android: solo recibe
       las imágenes que eliges y no tiene acceso al resto de tu galería.
     </p>
-    <p>Estos datos no se envían a ningún servidor nuestro. Salen del dispositivo solo en los casos descritos en las secciones de servicios de terceros, copias de seguridad y compartir.</p>
+    <p>Estos datos no se envían a ningún servidor nuestro. Salen del dispositivo solo en los casos descritos en las secciones de servicios de terceros, dictado por voz, copias de seguridad y compartir.</p>
   </section>
 
   <section aria-labelledby="sec3">
     <h2 id="sec3"><span class="icon" aria-hidden="true">🧑‍🤝‍🧑</span> Datos de tus clientes</h2>
     <p>
       Los datos de tus clientes (nombre, contacto, identificador fiscal, dirección, notas)
-      los introduces tú y se guardan solo en tu dispositivo. Tú eres quien decide qué
+      los introduces tú y se guardan solo en tu dispositivo. Si los dictas, el audio lo trata
+      el servicio de voz de tu móvil (consulta «Dictado por voz»). Tú eres quien decide qué
       datos de terceros guarda y quien responde de su tratamiento.
       SerPaDev no accede a ellos.
     </p>
@@ -148,7 +150,8 @@
     <ul>
       <li>
         <strong>Firebase Analytics:</strong> recoge eventos de uso
-        (por ejemplo, que se ha creado un presupuesto, un cliente, un aviso o una conformidad) y
+        (por ejemplo, que se ha creado un presupuesto, un cliente, un aviso o una conformidad), que se ha usado el dictado (en qué campo y un tramo de su
+        duración, o el motivo si falla; nunca el audio ni el texto) y
         propiedades como tu oficio, tu moneda, si tienes la versión premium y, en rangos
         aproximados, cuántos presupuestos has creado y en cuántos días distintos has creado o
         compartido presupuestos (por ejemplo, «de 4 a 10 presupuestos» o «de 8 a 15 días»).
@@ -180,7 +183,8 @@
       <li>
         <strong>Google Play:</strong> la versión premium es una compra única que gestiona
         Google Play. El pago lo procesa Google; SerPaDev no recibe los datos de tu tarjeta
-        ni de tu método de pago.
+        ni de tu método de pago. Si al comprar Google Play indica que ya tienes la versión premium,
+        la Aplicación intenta restaurarla.
       </li>
     </ul>
     <p>
@@ -209,14 +213,32 @@
     </p>
   </section>
 
+  <section aria-labelledby="sec-voz">
+    <h2 id="sec-voz"><span class="icon" aria-hidden="true">🎤</span> Dictado por voz</h2>
+    <p>
+      En algunos campos de texto puedes dictar en vez de escribir. La Aplicación pide el permiso de
+      micrófono solo cuando pulsas el botón del micrófono, y solo escucha mientras dura ese dictado.
+    </p>
+    <p>
+      La voz la convierte en texto el servicio de reconocimiento de voz de tu móvil (normalmente, el de
+      Google), que no forma parte de la Aplicación. Según ese servicio y los ajustes de tu móvil, puede
+      enviar el audio a sus servidores y tratarlo conforme a su propia política de privacidad (si es el de Google, la
+      <a href="https://policies.google.com/privacy">política de privacidad de Google</a>).
+    </p>
+    <p>
+      La Aplicación no guarda el audio ni lo envía a SerPaDev. Solo queda el texto que aparece en el
+      campo, que puedes corregir o borrar y que se trata como cualquier otro dato que escribes.
+    </p>
+  </section>
+
   <section aria-labelledby="sec5">
     <h2 id="sec5"><span class="icon" aria-hidden="true">💾</span> Copias de seguridad</h2>
     <ul>
-      <li><strong>Copia automática de Android:</strong> la Aplicación permite la copia de seguridad de Android. Si la tienes activada, Android puede guardar en tu cuenta de Google la base de datos de la Aplicación (incluidos tus clientes, presupuestos y tus firmas, también la firma de conformidad de tus clientes, y la imagen del código QR de tu banco, que se guardan en ella) y sus preferencias, y restaurarlas al cambiar de móvil. No incluye las fotos ni las imágenes: esas se recuperan con la copia manual en ZIP. La gestiona Google, no SerPaDev.</li>
-      <li><strong>Copia manual:</strong> puedes exportar una copia desde Ajustes. Puede ser un ZIP con las imágenes (si eliges incluir las fotos, también las de la conformidad) o un archivo JSON sin ellas; en ambos casos las firmas, incluida la de conformidad, y la imagen del código QR de tu banco van dentro de la copia. Ese archivo contiene tus datos y es tuyo: tú decides dónde guardarlo y con quién compartirlo.</li>
+      <li><strong>Copia automática de Android:</strong> la Aplicación permite la copia de seguridad de Android. Si la tienes activada, Android puede guardar en tu cuenta de Google la base de datos de la Aplicación (incluidos tus clientes, presupuestos y tus firmas, también la firma de conformidad de tus clientes, y la imagen del código QR de tu banco, que se guardan en ella) y sus preferencias, y restaurarlas al cambiar de móvil. No incluye los ficheros de fotos e imágenes (fotos de los trabajos, de las líneas y de la conformidad, imágenes del catálogo y tu logotipo actual): esos se recuperan con la copia manual en ZIP. Las imágenes que sí van, porque se guardan en la base de datos, son las firmas, la imagen del código QR de tu banco y, si tienes documentos en el archivo antiguo, el logotipo guardado con ellos. La gestiona Google, no SerPaDev.</li>
+      <li><strong>Copia manual:</strong> puedes exportar una copia desde Ajustes. Puede ser un ZIP con las fotos e imágenes (si eliges incluir las fotos, también las de la conformidad) o un archivo JSON sin las fotos ni las imágenes de las líneas y del catálogo; en ambos casos las firmas, incluida la de conformidad, la imagen del código QR de tu banco y tu logotipo van dentro de la copia. Ese archivo contiene tus datos y es tuyo: tú decides dónde guardarlo y con quién compartirlo.</li>
       <li><strong>Guardar copia en el móvil (Android):</strong> guarda la copia en la carpeta que elijas mediante el selector del sistema. Es tu archivo: protégelo y no lo compartas con tus clientes.</li>
       <li><strong>Qué incluyen las copias:</strong> los presupuestos archivados y los de la papelera, hasta que se vacía la papelera o se purgan. Las copias que ya hiciste conservan lo que contenían cuando las hiciste.</li>
-      <li><strong>Copia automática local:</strong> antes de restaurar datos, la Aplicación guarda copias en una carpeta privada de su propio espacio en tu dispositivo. Llevan los datos, las firmas (también la de conformidad) y la imagen del código QR de tu banco, pero no las fotos ni las demás imágenes.</li>
+      <li><strong>Copia automática local:</strong> antes de restaurar datos, la Aplicación guarda copias en una carpeta privada de su propio espacio en tu dispositivo. Llevan los datos, las firmas (también la de conformidad), la imagen del código QR de tu banco y tu logotipo, pero no las fotos ni las demás imágenes.</li>
     </ul>
   </section>
 
@@ -242,6 +264,12 @@
       siguiente pasada de limpieza). Al compartir, el componente que usa la Aplicación para compartir
       guarda una copia del archivo en esa caché privada; se borra con la misma limpieza.
     </p>
+    <p>
+      Al elegir o hacer una foto o una imagen, el sistema deja además una copia temporal en esa caché
+      privada, que puede conservar los metadatos de la cámara (también la ubicación). Esas copias se borran solas en la siguiente
+      limpieza (al abrir la Aplicación o volver a ella) cuando tienen al menos una hora, o al menos
+      24 horas si quedaba una foto pendiente de recuperar.
+    </p>
   </section>
 
   <section aria-labelledby="sec7">
@@ -258,10 +286,11 @@
       <li><strong>Internet:</strong> para los servicios de Google descritos (anuncios, estadísticas, informes de errores y compras).</li>
       <li><strong>Identificador de publicidad:</strong> para los anuncios de la versión gratuita.</li>
       <li><strong>Notificaciones:</strong> para mostrar tus avisos y recordatorios.</li>
+      <li><strong>Micrófono:</strong> solo para el dictado por voz. Se pide la primera vez que pulsas el botón; puedes denegarlo o retirarlo en los ajustes de Android y el resto de la Aplicación funciona igual.</li>
       <li><strong>Alarmas exactas (solo hasta Android 12L) e inicio del dispositivo:</strong> para programar y recuperar los avisos tras reiniciar el móvil.</li>
       <li><strong>Mantener activo el dispositivo:</strong> para que los avisos se entreguen a tiempo.</li>
     </ul>
-    <p>La Aplicación no te pide acceso a la ubicación ni al micrófono. Para elegir un logotipo o una imagen usa el selector de fotos del sistema y accede solo a las que seleccionas; para hacer una foto usa la cámara del sistema. La Aplicación no pide el permiso de cámara.</p>
+    <p>La Aplicación no te pide acceso a la ubicación. Para elegir un logotipo o una imagen usa el selector de fotos del sistema y accede solo a las que seleccionas; para hacer una foto usa la cámara del sistema. La Aplicación no pide el permiso de cámara.</p>
   </section>
 
   <section aria-labelledby="sec9">
