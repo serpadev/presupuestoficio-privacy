@@ -81,7 +81,7 @@
 <header>
   <h1>PresupuestoOficio</h1>
   <p>Política de Privacidad</p>
-  <p class="updated">Última actualización: 25 de diciembre de 2026</p>
+  <p class="updated">Última actualización: 31 de diciembre de 2026</p>
 </header>
 
 <main>
@@ -130,6 +130,12 @@
       Para elegir fotos, la Aplicación usa el selector de fotos del sistema Android: solo recibe
       las imágenes que eliges y no tiene acceso al resto de tu galería.
     </p>
+    <p>
+      Para proponerte la moneda y el impuesto al empezar, la Aplicación consulta en tu móvil el país de la
+      tarjeta SIM y de la red, la zona horaria y la región del sistema, sin pedir permisos ni acceder a tu
+      ubicación. Esas señales no se guardan ni se envían; sí se envían a las estadísticas la moneda y el
+      impuesto propuestos (consulta «Firebase Analytics»), que pueden indicar tu país.
+    </p>
     <p>Estos datos no se envían a ningún servidor nuestro. Salen del dispositivo solo en los casos descritos en las secciones de servicios de terceros, dictado por voz, copias de seguridad y compartir.</p>
   </section>
 
@@ -155,7 +161,19 @@
         propiedades como tu oficio, tu moneda, si tienes la versión premium y, en rangos
         aproximados, cuántos presupuestos has creado y en cuántos días distintos has creado o
         compartido presupuestos (por ejemplo, «de 4 a 10 presupuestos» o «de 8 a 15 días»).
-        También registra desde qué pantalla se abre la compra de la versión premium. No se envían
+        También registra desde qué pantalla se abre la compra de la versión premium.
+        Al empezar, recibe la moneda, de qué tipo de dato se ha deducido, el tipo de impuesto propuesto o
+        elegido (de una lista fija; nunca el nombre que escribas) y si los has cambiado. En un presupuesto
+        nuevo, recibe desde dónde abres el editor, qué falta si no te deja guardar y, si sales sin guardar,
+        si habías puesto cliente, si hiciste cambios, si faltaba el nombre o el precio de alguna línea y, por
+        tramos, cuántas líneas había y cuánto tiempo estuviste; nunca lo que escribes. Si cambias de moneda,
+        recibe la anterior, la nueva, desde qué pantalla y, cuando se te ofrecen, si aceptaste quitar los
+        precios de ejemplo o cambiar el impuesto.
+        Al crear un presupuesto, recibe cuántas líneas tiene, el tipo de impuesto y, si aplicas un
+        descuento, su porcentaje, redondeados a número entero; al editarlo, cuántas líneas tiene.
+        Como en cualquier conexión, Google deduce de la dirección IP una ubicación aproximada (país o
+        región); la Aplicación no accede a tu ubicación.
+        No se envían
         datos de tus clientes, importes ni fechas exactas, ni el texto de tu eslogan o de tu código QR, ni la imagen del código QR de tu banco.
         Está activado por defecto y puedes desactivarlo en Ajustes &gt; Privacidad &gt;
         «Estadísticas de uso». Al apagarlo, la Aplicación deja de recoger esos datos y
@@ -163,6 +181,8 @@
         sigue la política de retención de Firebase. Este interruptor solo afecta a Firebase
         Analytics: no afecta a AdMob ni a Crashlytics. Al abrir la Aplicación por primera vez,
         Firebase puede registrar eventos automáticos antes de que puedas apagarlo.
+        En los dispositivos con los que Google prueba automáticamente la Aplicación no se activan estas
+        estadísticas.
       </li>
       <li>
         <strong>Firebase Crashlytics:</strong> en la versión publicada recibe informes de
